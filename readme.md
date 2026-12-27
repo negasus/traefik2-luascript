@@ -1,10 +1,10 @@
 # Traefik2 LuaScript
 
-**LuaScript** is middleware for [Traefik v2](https://github.com/containous/traefik) for execute lua script with access to API
+**LuaScript** is middleware for [Traefik v2](https://github.com/traefik/traefik) for execute lua script with access to API
 
 Under cover used LUA VM from [Yusuke Inuzuka](https://github.com/yuin/gopher-lua)
 
-An [issue](https://github.com/containous/traefik/issues/1336#issuecomment-478517290)  
+An [issue](https://github.com/traefik/traefik/issues/1336#issuecomment-478517290)  
 
 Post on [the community portal](https://community.containo.us/t/custom-middleware-for-traefik2-lua-script/5463) 
 
@@ -441,7 +441,7 @@ Send a message to a traefik logger
 ```lua
 local log = require('log')
 
-log.error('an error occured')
+log.error('an error occurred')
 log.debug('header ' .. h .. ' not exist')
 ```
 
